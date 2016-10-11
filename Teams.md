@@ -6,7 +6,7 @@
 | **Team 2**  | Jeb Bearer   | Daniel Zhang   |              | Team 8    |
 | **Team 3**  | Anna Chung   | Sophia Sun     |              | Team 1    |
 | **Team 4**  | Ross Wollman | Woky Park      | Anthony Romm | Team 2    |
-| **Team 5**  |              |                |              | Team 3    |
+| **Team 5**  | Julien Chien | Justin Chan    |Farhan Attamimi| Team 3    |
 | **Team 6**  |              |                |              | Team 4    |
 | **Team 7**  |              |                |              | Team 5    |
 | **Team 8**  |              |                |              | Team 6    |
